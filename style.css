@@ -1,0 +1,39 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h5 {
+  font-weight: 700;
+}
+
+.text-orange {
+  color: #e76f00;
+}
+
+.btn-orange {
+  background-color: #e76f00;
+  color: white;
+  border: none;
+}
+
+.btn-orange:hover {
+  background-color: #cc5f00;
+  color: white;
+}
+
+.hero {
+  background: url('assets/gallery/photo1.jpg') center/cover no-repeat;
+  height: 60vh;
+  color: white;
+  text-shadow: 2px 2px 5px black;
+}
+
+.social-icons a {
+  color: white;
+  margin: 0 10px;
+  font-size: 1.5rem;
+}
+
+.social-icons a:hover {
+  color: #e76f00;
+}
